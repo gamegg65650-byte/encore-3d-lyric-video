@@ -2,11 +2,18 @@
 
 An animated lyric video for Rihanna’s **Don’t Stop the Music**. A 3D dancer shares the frame with the lyrics. During instrumental breaks, two more dancers take the place of the text.
 
-![Three dancers on a circular neon stage above a city at night](docs/frames/rooftop.jpg)
+<p align="center">
+  <a href="https://github.com/gamegg65650-byte/encore-3d-lyric-video/releases/download/v1.0.0/Rihanna.-.Dont.Stop.The.Music.Encore.60fps.mp4"><img src="docs/frames/rooftop.jpg" width="100%" alt="Download Encore — three dancers on a neon rooftop above the city"></a>
+</p>
 
-*00:20.5 — The rooftop sequence. All three dancers use the same character model, with different colors and choreography.*
+<p align="center">
+  <a href="https://github.com/gamegg65650-byte/encore-3d-lyric-video/releases/download/v1.0.0/Rihanna.-.Dont.Stop.The.Music.Encore.60fps.mp4"><img src="docs/download.svg" width="300" alt="Download Full Video"></a>
+</p>
 
-**Runtime** 4:27 · **Resolution** 1920 × 1080 · **Frame rate** 60 fps
+<p align="center">
+  <strong>4:27</strong> · 1080p · 60 fps · Stereo · MP4 · 708 MB<br>
+  <a href="https://github.com/gamegg65650-byte/encore-3d-lyric-video/releases/tag/v1.0.0">Release notes and file details</a>
+</p>
 
 ## How the video came together
 
@@ -65,4 +72,4 @@ Blender supplied the animated geometry and camera motion. [Python](https://www.p
 - **Motion:** Adobe Mixamo. **Lyric timing:** Jam-Jam.
 - **Images:** Three stills from the final Encore video.
 
-This documentation includes the project write-up and three stills. The music, full lyrics, original 3D assets, animation files, production scripts and video exports remain in the local production folder. The documentation alone cannot reproduce the render.
+The [full video with stereo audio](https://github.com/gamegg65650-byte/encore-3d-lyric-video/releases/tag/v1.0.0) is available in GitHub Releases. The original 3D assets, motion files, standalone audio, lyrics files and production scripts remain in the local production folder.
